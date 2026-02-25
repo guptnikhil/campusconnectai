@@ -1,0 +1,81 @@
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Gradient Background */
+.gradient-bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(-45deg,#0f172a,#1e3a8a,#9333ea,#0ea5e9);
+    background-size:400% 400%;
+    animation:gradientMove 15s ease infinite;
+    z-index:-1;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Glass Navbar */
+.glass-nav{
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.1);
+}
+
+/* Hero */
+.hero{
+    padding:120px 20px;
+}
+
+.hero-title{
+    font-size:3rem;
+    font-weight:700;
+    animation:fadeUp 1.5s ease;
+}
+
+.hero-sub{
+    opacity:0.8;
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* 3D Card */
+.card-3d{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:20px;
+    transition:0.4s;
+    transform-style:preserve-3d;
+}
+
+.card-3d:hover{
+    transform:rotateY(10deg) rotateX(5deg) scale(1.05);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Gallery */
+.gallery-img{
+    width:100%;
+    border-radius:20px;
+    transition:0.5s;
+}
+
+.gallery-img:hover{
+    transform:scale(1.05) rotate(2deg);
+}
+
+/* Footer */
+footer{
+    background:rgba(0,0,0,0.4);
+}
